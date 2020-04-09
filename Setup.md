@@ -1,2 +1,1 @@
-
-![4 Longrunner WS2812B Strip Panel - 32x32](https://drive.google.com/file/d/1945favoFHI_zqTtmVIooUF-qdGROQiyz/view?usp=sharing)
+(https://user-images.githubusercontent.com/61739179/78905467-53494480-7a7e-11ea-9582-89b1626eef99.jpg)
