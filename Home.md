@@ -1,1 +1,1 @@
-Welcome to the Game_of_Life_Interactive wiki!
+![Presentation IED interactive painting](https://user-images.githubusercontent.com/61739179/79769057-ee1e0a80-832b-11ea-90b5-67829dca7f02.png)
