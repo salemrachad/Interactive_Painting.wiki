@@ -1,1 +1,1 @@
-![Presentation IED interactive painting](https://user-images.githubusercontent.com/61739179/79769057-ee1e0a80-832b-11ea-90b5-67829dca7f02.png)
+![main-page-sketch](https://user-images.githubusercontent.com/61739179/79780058-a4d5b700-833b-11ea-9721-27b420642cf1.gif)
