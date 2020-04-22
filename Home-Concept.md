@@ -5,7 +5,7 @@
 - Interactive painting
 
 ![GOL+Interactive](https://user-images.githubusercontent.com/61739179/79981788-8e4b6f00-84a5-11ea-99f7-843627b35f14.png)
-- Initial state of the Game of life will start from the user Silhouette snapshotted by webcam
+- Game of Life doesn't exist without a user to witness it
 
 ![States](https://user-images.githubusercontent.com/61739179/79981826-9c00f480-84a5-11ea-98b8-edd47b2f95ca.png)
 - Add weather module and separate states
