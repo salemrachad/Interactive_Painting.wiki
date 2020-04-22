@@ -1,5 +1,4 @@
-![GOL paint](https://user-images.githubusercontent.com/61739179/79981687-652ade80-84a5-11ea-82fa-20c903573378.png)
-- Game of life painting
+![GOL paint](https://user-images.githubusercontent.com/61739179/79981687-652ade80-84a5-11ea-82fa-20c903573378.png)- Game of life painting
 
 ![Interactive](https://user-images.githubusercontent.com/61739179/79981762-82f84380-84a5-11ea-9eba-74f9805bf06d.png)
 - Interactive painting
