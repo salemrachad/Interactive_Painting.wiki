@@ -9,6 +9,7 @@ When the painting senses motion, i.e someone exiting/entering the apartment it
 will display the Weather Information or snap a picture and use it as the initial
 state for Conway's Game of life.  Where the idea is that life doesn't only happen to you.
 At some level you create it. So your presence is essence in that exchange.
+  * *https://github.com/salemrachad/Interactive_Painting/wiki/0.0-Concept*
 
 * I am going to be using an Arduino nano 33 IoT to control WS2812b LED displays. It has a 
 good price bends for creative shaping can connect multiple matrixes together and easily controlled
