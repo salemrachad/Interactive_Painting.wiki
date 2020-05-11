@@ -14,7 +14,7 @@ At some level you create it. So your presence is essence in that exchange.
 good price bends for creative shaping can connect multiple matrixes together and easily controlled
 by the fastLED or Neopixel Library. Every LED on that requires 5 mA so make sure to do the correct calculations
 and chose the correct power supply.
- * *https://github.com/salemrachad/Interactive_Painting/wiki/0.1-Setup*
+  * *https://github.com/salemrachad/Interactive_Painting/wiki/0.1-Setup*
 
 * I am using openWeather API call to get the weather information needed.
   * *https://github.com/salemrachad/Interactive_Painting/wiki/1.2-WIFI---API---JSON*
