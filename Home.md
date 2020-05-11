@@ -18,6 +18,7 @@ and chose the correct power supply.
   * *https://github.com/salemrachad/Interactive_Painting/wiki/0.1-Setup*
 
 * I am using openWeather API call to get the weather information needed.
+  * *https://github.com/salemrachad/Interactive_Painting/wiki/1.0-Weather-Sprites*
   * *https://github.com/salemrachad/Interactive_Painting/wiki/1.2-WIFI---API---JSON*
 
 * The Game of Life, also known simply as Life, is a cellular automaton devised by the British mathematician 
