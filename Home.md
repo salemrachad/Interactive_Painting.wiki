@@ -18,7 +18,8 @@ power supply.
   * *https://github.com/salemrachad/Interactive_Painting/wiki/0.1-Setup*
 
 * I am using openWeather API call to get the weather information needed.
-* *https://github.com/salemrachad/Interactive_Painting/wiki/1.2-WIFI---API---JSON*
+  * *https://github.com/salemrachad/Interactive_Painting/wiki/1.2-WIFI---API---JSON*
 
-* The Game of Life, also known simply as Life, is a cellular automaton devised by the British mathematician John Horton Conway in 1970. It is a zero-player game, meaning that its evolution is determined by its initial state, requiring no further input.  *https://github.com/salemrachad/Interactive_Painting/wiki/2.0-GOL-Rules*
+* The Game of Life, also known simply as Life, is a cellular automaton devised by the British mathematician John Horton Conway in 1970. It is a zero-player game, meaning that its evolution is determined by its initial state, requiring no further input.  
+  * *https://github.com/salemrachad/Interactive_Painting/wiki/2.0-GOL-Rules*
  
